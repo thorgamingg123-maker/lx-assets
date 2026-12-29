@@ -1,14 +1,14 @@
 {
-  "activeEventId": "christmas-2026",
+  "activeEventId": "live-banner",
   "events": [
     {
-      "id": "christmas-2026",
-      "title": "MERRY CHRISTMAS",
+      "id": "live-banner",
+      "title": "NOTICE BOARD",
       "type": "image",
-      "mediaUrl": "https://raw.githubusercontent.com/thorgamingg123-maker/lx-assets/main/Picsart_26-12-25_01-11-09-337.jpg",
-      "posterUrl": "https://raw.githubusercontent.com/thorgamingg123-maker/lx-assets/main/Picsart_26-12-25_01-11-09-337.jpg",
-      "activeFrom": "2026-12-20",
-      "activeUntil": "2026-12-27"
+      "mediaUrl": "https://raw.githubusercontent.com/thorgamingg123-maker/lx-assets/main/notice-board/banner.jpg",
+      "posterUrl": "https://raw.githubusercontent.com/thorgamingg123-maker/lx-assets/main/notice-board/banner.jpg",
+      "activeFrom": "2026-01-01",
+      "activeUntil": "2099-12-31"
     }
   ]
 }
